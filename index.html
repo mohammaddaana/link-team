@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kraken Team Links</title>
+    <link rel="icon" type="file.jpg" href="file.jpg" />
+
+    <style>
+      /* 🌊 Animated ocean gradient */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        color: #c5c6c7;
+        min-height: 100vh;
+        display: flex;
+        align-items: center; /* center vertically */
+        justify-content: center; /* center horizontally */
+        background: linear-gradient(120deg, #011627, #003b5c, #045d6b);
+        background-size: 300% 300%;
+        animation: waveMotion 12s ease-in-out infinite;
+        overflow-x: hidden;
+        text-align: center;
+      }
+      @keyframes waveMotion {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      /* 🧊 Card */
+      .container {
+        position: relative;
+        z-index: 10;
+        background: rgba(10, 20, 25, 0.6);
+        padding: 2rem 1.5rem;
+        border-radius: 24px;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(102, 252, 241, 0.2);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+        width: min(92vw, 420px); /* ✅ responsive width, centered */
+        box-sizing: border-box;
+      }
+
+      /* Logo */
+      .logo {
+        width: 96px;
+        height: 96px;
+        border-radius: 50%;
+        margin-bottom: 12px;
+        object-fit: cover;
+        box-shadow: 0 0 24px #45a29e;
+        animation: float 5s ease-in-out infinite;
+      }
+      @keyframes float {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      /* Title & subtitle */
+      h1 {
+        color: #66fcf1;
+        margin: 6px 0 12px;
+        font-weight: 800;
+        letter-spacing: 0.3px;
+        font-size: clamp(
+          1.4rem,
+          2.2vw + 0.8rem,
+          2rem
+        ); /* ✅ always looks right */
+      }
+      p.sub {
+        margin: 0 0 20px;
+        line-height: 1.6;
+        font-size: clamp(0.9rem, 0.5vw + 0.8rem, 1rem);
+        color: #cfeeedcc;
+      }
+
+      /* Buttons */
+      .link {
+        display: flex; /* ✅ center content inside */
+        align-items: center; /* vertical center */
+        justify-content: center; /* horizontal center */
+        gap: 0.6rem; /* space between emoji and text */
+        width: 100%;
+        margin: 10px 0;
+        padding: 14px 18px;
+        background: rgba(31, 40, 51, 0.88);
+        color: #66fcf1;
+        text-decoration: none;
+        border-radius: 14px;
+        border: 1px solid #45a29e;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease,
+          background 0.2s ease,
+          color 0.2s ease;
+        font-weight: 700;
+        font-size: clamp(0.95rem, 0.6vw + 0.8rem, 1.05rem);
+        box-sizing: border-box;
+      }
+      .link:hover {
+        background: #45a29e;
+        color: #0b0c10;
+        transform: translateY(-2px);
+        box-shadow: 0 0 15px #45a29e;
+      }
+
+      footer {
+        margin-top: 22px;
+        font-size: 0.85rem;
+        color: #9aa;
+      }
+
+      /* Mobile tweaks */
+      @media (max-width: 420px) {
+        .container {
+          padding: 1.6rem 1rem;
+          border-radius: 18px;
+        }
+        .logo {
+          width: 84px;
+          height: 84px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img src="file.jpg" alt="Kraken Logo" class="logo" />
+      <h2>⚡Kraken Team⚡</h2>
+      <p class="sub">
+        يقدم الفريق ورش عمل ودورات في التكنولوجيا والبرمجة ومختلف المجالات
+        التقنية
+      </p>
+      <a
+        class="link"
+        href="https://www.linkedin.com/company/krakenteam/posts/?feedView=all"
+        target="_blank"
+        >💼 LinkedIn Profile</a
+      >
+
+      <a
+        class="link"
+        href="https://www.instagram.com/krr_kn?igsh=MnliYTFsaDFybnJr"
+        target="_blank"
+        >📸 Instagram Profile</a
+      >
+
+      <a
+        class="link"
+        href="https://www.youtube.com/@KrakenTeam8"
+        target="_blank"
+        >🎥 YouTube Channel</a
+      >
+
+      <a
+        class="link"
+        href="https://chat.whatsapp.com/Cj4xaABm7pl4yCodwBEFlq"
+        target="_blank"
+        >🦑 Kraken
+      </a>
+
+      <footer> Kraken Team | Powered by Team</footer>
+    </div>
+  </body>
+</html>
